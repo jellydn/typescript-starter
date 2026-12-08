@@ -2,7 +2,7 @@
 # yarn lockfile v1
 
 
-"@babel/code-frame@^7.0.0", "@babel/code-frame@^7.29.17":
+"@babel/code-frame@^7.0.0":
   version "7.29.17"
   resolved "https://registry.yarnpkg.com/@babel/code-frame/-/code-frame-7.29.17.tgz#3a627119ecce63a24a9c2aca5eec7255365bbfed"
   integrity sha512-IdlVpcDeoDATtN2cfmnVk0A4XJKhu7SlpGuSaiOFdko09YC1MD07WokWUSEdw5R2o4o8VObX2LzViQW6VXnzkA==
@@ -11,7 +11,7 @@
     js-tokens "^4.0.0"
     picocolors "^1.1.1"
 
-"@babel/generator@^7.28.0", "@babel/generator@^7.29.17":
+"@babel/generator@^7.28.0":
   version "7.29.17"
   resolved "https://registry.yarnpkg.com/@babel/generator/-/generator-7.29.17.tgz#8eadeacf2f1225c736a1da261bcb8d627ddbe7d7"
   integrity sha512-xjNUVINWex7s4U0vESYwa8ChCBnmvhCQ6nkAdnhM8WYPlhXvU9D9fPurOSYQLV4FwcNXacDkN/MWIPNHsTI2OA==
@@ -21,11 +21,6 @@
     "@jridgewell/gen-mapping" "^0.3.12"
     "@jridgewell/trace-mapping" "^0.3.28"
     jsesc "^3.0.2"
-
-"@babel/helper-globals@^7.29.17":
-  version "7.29.17"
-  resolved "https://registry.yarnpkg.com/@babel/helper-globals/-/helper-globals-7.29.17.tgz#6bbfd1baba66b70e212dfd23cfe960783e3d3ed6"
-  integrity sha512-SeQUwFlH8hH1vjUmBFeqwxt6Nsjp01MKEZOtZPJ86lpA4GBdb/o0dShjC+Awf7v74/+84KIL1RiJ4TOJj6gU+A==
 
 "@babel/helper-string-parser@^7.29.17":
   version "7.29.17"
@@ -43,28 +38,6 @@
   integrity sha512-I+0olVqWMm9bimQJc/5B3jn1nivNDXtnMtDVs07XdHzZLcWa2N/mlCTPmAsQg95QcKoXSuFD2Yz4fwdtoyk7DQ==
   dependencies:
     "@babel/types" "^7.29.17"
-
-"@babel/template@^7.29.17":
-  version "7.29.17"
-  resolved "https://registry.yarnpkg.com/@babel/template/-/template-7.29.17.tgz#1c6637fff5dadaa4fab9580880b34580f4908f96"
-  integrity sha512-D4nOLKOzIBwn7/Z78h3UPEwzFObmPVTukBJ9+63BijgMVeLj6mQ77FJb6YCZ4QBo6VjAk/yj4QnpKusTcBy6vA==
-  dependencies:
-    "@babel/code-frame" "^7.29.17"
-    "@babel/parser" "^7.29.17"
-    "@babel/types" "^7.29.17"
-
-"@babel/traverse@^7.28.0":
-  version "7.29.17"
-  resolved "https://registry.yarnpkg.com/@babel/traverse/-/traverse-7.29.17.tgz#150855ed3f60ce71909364af91cc743ccc325eb7"
-  integrity sha512-q+CnfQcmNfDdOUARkt9FWtdR0HPOCcyQBj1Z7l2SOpFIfUB/XI3dXS0B5UOlZWwQCun80xVhgcv4ip6w128u9g==
-  dependencies:
-    "@babel/code-frame" "^7.29.17"
-    "@babel/generator" "^7.29.17"
-    "@babel/helper-globals" "^7.29.17"
-    "@babel/parser" "^7.29.17"
-    "@babel/template" "^7.29.17"
-    "@babel/types" "^7.29.17"
-    debug "^4.3.1"
 
 "@babel/types@^7.28.0", "@babel/types@^7.29.17":
   version "7.29.17"
@@ -888,17 +861,15 @@
     estraverse "^5.3.0"
     picomatch "^4.0.2"
 
-"@trivago/prettier-plugin-sort-imports@6.0.3":
-  version "6.0.3"
-  resolved "https://registry.yarnpkg.com/@trivago/prettier-plugin-sort-imports/-/prettier-plugin-sort-imports-6.0.3.tgz#31e3f35dc076f154c423e6956d1d880d22a78d01"
-  integrity sha512-7UDc5sF67ahdvoXGjOEZbJPRuhKvCWbLKcb33kT0q2tKA1V2kaZ4j5+sPkpP4y9PPbzmmU4osfkqAE8zrATX3g==
+"@trivago/prettier-plugin-sort-imports@6.1.0":
+  version "6.1.0"
+  resolved "https://registry.yarnpkg.com/@trivago/prettier-plugin-sort-imports/-/prettier-plugin-sort-imports-6.1.0.tgz#200a0d7cb152b295e3711bedd733e1a3a209d20e"
+  integrity sha512-UYsX13EZmw8vdDqJRwTkrgRdmVnCZh9M4EXqeaUV26a3/1fViCFxnf5v5+xJJNkXTPX630S7fkH3XxbsRxKOrQ==
   dependencies:
     "@babel/generator" "^7.28.0"
     "@babel/parser" "^7.28.0"
-    "@babel/traverse" "^7.28.0"
     "@babel/types" "^7.28.0"
     javascript-natural-sort "^0.7.1"
-    lodash-es "^4.18.1"
     minimatch "^11.0.8"
     parse-imports-exports "^0.2.4"
 
@@ -3517,11 +3488,6 @@ locate-path@^7.2.0:
   integrity sha512-gvVijfZvn7R+2qyPX8mAuKcFGDf6Nc61GdvGafQsHL0sBIxfKzA+usWn4GFC/bk+QdwPUD4kWFJLhElipq+0VA==
   dependencies:
     p-locate "^6.0.0"
-
-lodash-es@^4.18.1:
-  version "4.18.1"
-  resolved "https://registry.yarnpkg.com/lodash-es/-/lodash-es-4.18.1.tgz#b962eeb80d9d983a900bf342961fb7418ca10b1d"
-  integrity sha512-J8xewKD/Gk22OZbhpOVSwcs60zhd95ESDwezOFuA3/099925PdHJ7OFHNTGtajL3AlZkykD32HykiMo+BIBI8A==
 
 lodash.camelcase@^4.3.0:
   version "4.3.0"
